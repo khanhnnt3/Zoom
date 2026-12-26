@@ -4,7 +4,13 @@
     <TargetFramework>net10.0-windows</TargetFramework>
     <OutputType>Library</OutputType>
     <GenerateDocumentationFile>False</GenerateDocumentationFile>
+    <Version>1.0.0</Version>
+    <PluginRepository>https://github.com/khanhnnt3/Zoom</PluginRepository>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="Localization\*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
     <PlatformTarget>x64</PlatformTarget>

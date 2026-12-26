@@ -1,0 +1,6 @@
+C:\Users\Khanh\AppData\Local\Temp\zb\Zoom\Zoom\bin\Release\net10.0-windows\Zoom.dll
+https://github.com/khanhnnt3/Zoom
+1.0.0
+Release
+min:3.0.0
+Localization\en-US.json
