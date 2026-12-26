@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <OutputType>Library</OutputType>
     <GenerateDocumentationFile>False</GenerateDocumentationFile>
   </PropertyGroup>
@@ -26,6 +26,7 @@
 
   <Target Name="CopyFiles" AfterTargets="Build">
     <Copy SourceFiles="$(OutDir)$(TargetName)$(TargetExt); $(OutDir)$(TargetName).pdb;" DestinationFolder="..\..\GameHelper2\GameHelper\$(OutDir)win-x64\Plugins\$(ProjectName)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="Localization\en-US.json" DestinationFolder="..\..\GameHelper2\GameHelper\$(OutDir)win-x64\Plugins\$(ProjectName)\Localization" SkipUnchangedFiles="true" Condition="Exists('Localization\en-US.json')" />
   </Target>
 
 </Project>

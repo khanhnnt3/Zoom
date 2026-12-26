@@ -1,0 +1,7 @@
+{
+  "plugin.description": "Zoom the camera out further than vanilla, with an option to disable mouse-wheel zoom.",
+  "zoom.value": "Zoom value",
+  "zoom.value.tooltip": "Maximum camera zoom-out distance. Higher values zoom the camera out further.",
+  "zoom.disableWheel": "Disable mouse wheel zoom",
+  "zoom.disableWheel.tooltip": "When checked, scrolling the mouse wheel no longer zooms the camera."
+}
